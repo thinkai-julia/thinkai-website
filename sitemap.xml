@@ -71,6 +71,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.thinkai.team/blog/what-your-ai-agent-needs-to-know/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.thinkai.team/blog/questions-to-ask-before-hiring-an-ai-vendor/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
