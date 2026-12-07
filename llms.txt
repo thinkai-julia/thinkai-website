@@ -25,6 +25,7 @@ ThinkAI is human-led: strategy, judgment, and creative direction come from peopl
 ## Blog
 
 - [Blog](https://www.thinkai.team/blog/): Practical articles on AI, automation, and growth for service businesses.
+- [Why Messy CRM Data Breaks AI Automation Before It Starts](https://www.thinkai.team/blog/why-messy-crm-data-breaks-ai-automation/): AI phone agents and sales automation don't clean up a messy CRM, they just act on it faster. Here's what to check before you automate.
 - [How to Prepare Your Team Before You Turn On an AI System](https://www.thinkai.team/blog/preparing-your-team-for-an-ai-rollout/): The technology is rarely what makes an AI rollout fail. How your team hears about it, and what role they're given once it's live, usually decides the outcome.
 - [What Your AI Agent Needs to Know Before It Talks to Customers](https://www.thinkai.team/blog/what-your-ai-agent-needs-to-know/): Picking AI software is the easy part. Here's what actually needs deciding before an AI phone or chat agent should be allowed to talk to a real customer.
 - [What to Ask Before You Hire an AI Vendor](https://www.thinkai.team/blog/questions-to-ask-before-hiring-an-ai-vendor/): Every service business is getting pitched AI right now. Here are the questions worth asking before you hire anyone to build it, not after.
